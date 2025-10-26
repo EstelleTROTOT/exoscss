@@ -1,0 +1,90 @@
+.Titre {
+   display: none; 
+}
+h1{
+    font-size: 1em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.entete {
+    background-color:#FFF44F ;
+    text-align: center;
+    color: white;
+    padding: 1em;
+}
+.nav{
+    background-color:#095228;
+    text-align: center;
+    color: white;
+    padding: 1em;
+}
+
+#mainFooter{
+    background-color:black;
+    text-align: center;
+    color: white;
+    padding: 1em;
+}
+#colonne{
+    display: grid;
+    grid-template-columns:2fr 1fr;
+    
+    
+}
+.colonneGauche{
+    background-color:#11114E;
+    text-align: center;
+    color: white;
+    padding: 1em;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 5px;
+}
+.section1{
+    background-color:purple;
+    padding: 20px;
+}
+.section2{
+    background-color:purple;
+    padding: 20px;
+}
+.colonneDroite{
+    background-color:purple;
+    text-align: center;
+    color: white;
+    padding: 1em;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+@media only screen and (max-width:800px) {
+#colonne{
+    grid-template-columns:auto
+}
+.colonneGauche {
+        margin-bottom: 5px;
+        margin-right: 0px;
+    
+}
+.colonneDroite {
+        margin-top: 5px;
+         margin-left:0px
+    
+}
+}
+@media only screen and (max-width:400px) {
+#colonne{
+    grid-template-columns:auto
+}
+.colonneGauche {
+        margin-bottom: 5px;
+        margin-right: 0px;
+    
+}
+.colonneDroite {
+        margin-top: 5px;
+         margin-left:0px
+    
+}
+}
+    
+
